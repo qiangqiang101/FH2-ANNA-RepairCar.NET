@@ -1,7 +1,9 @@
 name: Build
 
 # Builds RepairCar as NativeAOT and zips it laid out for the Azimuth folder:
-#   RepairCar-<version>-NativeAOT.zip   fh2-mods\RepairCar.dll   (one native DLL, no .NET needed)
+#   RepairCar-<version>-NativeAOT.zip   fh2-mods\RepairCar.dll     Forza Horizon 2
+#                                       fh2ff-mods\RepairCar.dll   Forza Horizon 2 Presents Fast & Furious
+#   (the same native DLL in each game's mods folder, no .NET needed)
 #
 #   - publishing a release: build, upload the zip as an artifact and attach it to the release. The tag has to
 #     be the version in ModInfo (RepairCar.vb), since that's what the in-game update check compares the latest
@@ -95,8 +97,12 @@ jobs:
       - name: Stage the zip's contents
         run: |
           set -e
-          mkdir -p stage/aot/fh2-mods
-          cp FH2_RepairCar.NET/RepairCar/bin/Release/net10.0/win-x64/publish/RepairCar.dll stage/aot/fh2-mods/
+          # One DLL for both games (the SDK picks each game's addresses), in each one's mods folder.
+          dll=FH2_RepairCar.NET/RepairCar/bin/Release/net10.0/win-x64/publish/RepairCar.dll
+          for dir in fh2-mods fh2ff-mods; do
+            mkdir -p "stage/aot/$dir"
+            cp "$dll" "stage/aot/$dir/"
+          done
           cp FH2_RepairCar.NET/README.md FH2_RepairCar.NET/LICENSE stage/aot/
           (cd stage && find . -type f | sort)
 

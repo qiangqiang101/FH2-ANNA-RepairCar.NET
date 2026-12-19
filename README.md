@@ -2,7 +2,7 @@
 
 [![Build](https://github.com/qiangqiang101/FH2_RepairCar.NET/actions/workflows/build.yml/badge.svg)](https://github.com/qiangqiang101/FH2_RepairCar.NET/actions/workflows/build.yml)
 
-A small Forza Horizon 2 mod, written in VB.NET for [FH2 Mod Platform for .NET](https://github.com/qiangqiang101/FH2-ModPlatform.NET). It adds a **Repair** option to ANNA's **Car** menu, which fixes all damage on your current car for **$100** credits.
+A small mod for Forza Horizon 2 and Forza Horizon 2 Presents Fast & Furious, written in VB.NET for [FH2 Mod Platform for .NET](https://github.com/qiangqiang101/FH2-ModPlatform.NET). It adds a **Repair** option to ANNA's **Car** menu, which fixes all damage on your current car for **$100** credits.
 
 ## Features
 
@@ -14,11 +14,12 @@ A small Forza Horizon 2 mod, written in VB.NET for [FH2 Mod Platform for .NET](h
 
 ## Requirements
 
-- Forza Horizon 2 (Azimuth) with the [FH2 Mod Platform](https://github.com/Trinculo54/fh2-mod-platform) 2.8.0 or later. No .NET runtime or Platform.NET needed.
+- Forza Horizon 2 or Forza Horizon 2 Presents Fast & Furious (Azimuth) with the [FH2 Mod Platform](https://github.com/Trinculo54/fh2-mod-platform): 2.8.0 or later for Forza Horizon 2, 2.10.0 or later for Fast & Furious. No .NET runtime or Platform.NET needed.
+- [FH2 ANNA](https://github.com/qiangqiang101/FH2-ANNA), for the menu. In Fast & Furious it needs a version that supports Fast & Furious (its `FH2ANNA.dll` in `fh2ff-mods`).
 
 ## Installing
 
-Download `RepairCar-<version>-NativeAOT.zip` from [Releases](https://github.com/qiangqiang101/FH2_RepairCar.NET/releases) and extract it into your Azimuth folder (the one with `azimuth.exe`). It installs one DLL, `fh2-mods\RepairCar.dll`, and needs no .NET runtime. To remove the mod, delete that file.
+Download `RepairCar-<version>-NativeAOT.zip` from [Releases](https://github.com/qiangqiang101/FH2_RepairCar.NET/releases) and extract it into your Azimuth folder (the one with `azimuth.exe`). It installs the same DLL for each game: `fh2-mods\RepairCar.dll` for Forza Horizon 2 and `fh2ff-mods\RepairCar.dll` for Fast & Furious, and needs no .NET runtime. If you only play one of them, the other folder's copy can go. To remove the mod, delete those files.
 
 ## Usage
 

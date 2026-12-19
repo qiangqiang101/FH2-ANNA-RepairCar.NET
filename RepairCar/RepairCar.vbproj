@@ -32,7 +32,7 @@
 
   <ItemGroup>
     <!-- build: the SDK's props/targets come from the source above, not the package too (twice breaks NativeAOT). -->
-    <PackageReference Include="FH2ModPlatform" Version="0.9.0" ExcludeAssets="build;buildTransitive" />
+    <PackageReference Include="FH2ModPlatform" Version="0.14.0" ExcludeAssets="build;buildTransitive" />
   </ItemGroup>
 
   <ItemGroup>
