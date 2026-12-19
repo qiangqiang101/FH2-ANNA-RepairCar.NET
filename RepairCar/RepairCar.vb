@@ -9,7 +9,7 @@ Public Class RepairCar
 
     Public Overrides ReadOnly Property Info As ModInfo
         Get
-            Return New ModInfo("RepairCar", "1.0.0.0") With {
+            Return New ModInfo("RepairCar", "1.0.0.1") With {
                 .Description = "Repair Player's Car.",
                 .CheckUpdates = True,
                 .GithubRepo = "qiangqiang101/FH2-ANNA-RepairCar.NET",
